@@ -13,5 +13,6 @@ public class FirstTest {
         System.out.println("My First Java Automation Project");
 
         System.out.println("Learning Java with Maven and Selenium");
+        System.out.println("Jenkins automatic trigger test!");
     }
 }
