@@ -1,8 +1,12 @@
+
 package com.practice.tests;
+
+import org.testng.annotations.Test;
 
 public class FirstTest {
 
-    public static void main(String[] args) {
+    @Test
+    public void firstTest() {
 
         System.out.println("Hello Shreenithya!");
 
